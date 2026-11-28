@@ -1,5 +1,7 @@
 # Inventory & Sales Management System
 
+**🔗 Live demo: [inventory-management-system-ashy-ten.vercel.app](https://inventory-management-system-ashy-ten.vercel.app)** (sample data; anyone can add or edit products)
+
 A full-stack inventory management application built with React, FastAPI, PostgreSQL, and SQLAlchemy.
 
 The system allows users to manage products, track stock movements, search inventory, and view useful inventory reports through a responsive dashboard.
