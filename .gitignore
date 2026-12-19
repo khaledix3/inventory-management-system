@@ -13,3 +13,4 @@ frontend/dist/
 # Logs / editor files
 *.log
 .vscode/
+.pytest_cache/
